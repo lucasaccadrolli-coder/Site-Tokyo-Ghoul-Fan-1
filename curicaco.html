@@ -1,0 +1,146 @@
+﻿<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta charset="UTF-8">
+    <title>Tokyo Ghoul</title>
+    <link href="style.css" rel="stylesheet">
+</head>
+<body>
+    <header>
+        <h1>Tokyo Ghoul</h1>
+        <nav>
+            <a href="https://www.amazon.com.br/Tokyo-Ghoul-Complete-vols-premium/dp/1974718476?source=ps-sl-shoppingads-lpcontext&ref_=fplfs&psc=1&smid=A1ZZFT5FULY4LN" target="_blank">Comprar RE</a>
+            <a href="https://panini.com.br/box-tokyo-ghoul-vols-1-ao-14" target="_blank">Comprar</a>
+            <a href="personagens.html">Personagens</a>
+
+        </nav>
+    </header>
+
+    <main>
+        <aside>
+            <h2>CONHEÇA MAIS SOBRE</h2>
+            <ul>
+                <li><a href="https://www.aficionados.com.br/tokyo-ghoul-historia-personagens-temporadas/" target="_blank">Resumo das temporadas do anime</a></li>
+                <li><a href="https://tokyoghoul.fandom.com/wiki/Tokyo_Ghoul" target="_blank">Tokyo Ghoul Wiki</a></li>
+                <li><a href="https://www.deviantart.com/tag/tokyoghoul" target="_blank">Fanarts Tokyo Ghoul</a></li>
+                <button onclick="ativarOlhoGhoul()">Ativar Olho Ghoul</button>
+                <button onclick="desativarOlhoGhoul()">Voltar ao Normal</button>
+            </ul>
+        </aside>
+
+        <section>
+            <div class="container">
+                <img src="WALLPAPER KANEKI 👁.jpeg" alt="Kaneki 1">
+                <img src="RRRmu37b.jpeg" alt="Kaneki 2">
+                <img src="aVQh6joW.jpeg" alt="Kaneki 3">
+                <img src="HhI2xi5r.jpeg" alt="Kaneki 4">
+            </div>
+
+            <p>
+                Ken Kaneki era um estudante tranquilo e apaixonado por livros. Um dia, ele sai com uma garota chamada Rize, sem saber que ela é uma ghoul — uma criatura que se alimenta de carne humana. Durante um ataque, Kaneki quase morre, mas sobrevive após uma cirurgia onde os órgãos de Rize são colocados nele. Isso o transforma em meio-humano, meio-ghoul.
+            </p>
+            <p>
+                A partir daí, Kaneki precisa lidar com a fome por carne, o medo de perder sua humanidade e os conflitos entre humanos e ghouls. Ele passa por muita dor, muda de personalidade várias vezes e se torna mais forte, tentando proteger quem ama e buscar um mundo onde humanos e ghouls possam viver em paz.
+            </p>
+            <p>
+                Sua história é cheia de sofrimento, luta e crescimento — mostrando como alguém pode mudar completamente quando é forçado a enfrentar o lado mais sombrio da vida.
+            </p>
+
+            <h2>Abertura do Anime</h2>
+            <video width="560" height="315" controls>
+                <source src="unravel.mp4" type="video/mp4">
+                Seu navegador não suporta vídeo.
+            </video>
+
+        </section>
+    </main>
+
+    <button id="toggleTema">Alternar Modo Ghoul</button>
+
+    <footer>
+        <p>Lucas Moraes da Cruz Accadrolli | 20250020439 | lucasaccadrolli@gmail.com</p>
+    </footer>
+    <script>
+        const botaoTema = document.getElementById("toggleTema");
+        botaoTema.addEventListener("click", () => {
+            document.body.classList.toggle("ghoul");
+        });
+    </script>
+    <script src="Lokiomeo.js"></script>
+    <script>
+        function ativarOlhoGhoul() {
+            const imagens = document.querySelectorAll("img");
+            imagens.forEach(img => {
+                img.style.filter = "drop-shadow(0 0 15px red) saturate(200%)";
+                img.style.transform = "scale(1.05)";
+                img.style.transition = "0.5s";
+            });
+        }
+
+        function desativarOlhoGhoul() {
+            const imagens = document.querySelectorAll("img");
+            imagens.forEach(img => {
+                img.style.filter = ""; 
+                img.style.transform = ""; 
+                img.style.transition = "0.5s";
+            });
+        }
+
+        const titulos = document.querySelectorAll("h1, h2");
+
+        titulos.forEach(titulo => {
+            titulo.addEventListener("dblclick", () => {
+                titulo.style.color = "#b30000";
+                titulo.style.textShadow = "0 0 10px red";
+            });
+        });
+
+        const imagens = document.querySelectorAll(".personagem img");
+
+        imagens.forEach(img => {
+
+            img.addEventListener("mouseover", () => {
+                img.style.transform = "scale(1.1)";
+                img.style.filter = "drop-shadow(0 0 15px red) saturate(180%)";
+                img.style.border = "3px solid #b30000";
+                img.style.transition = "0.3s";
+            });
+
+            img.addEventListener("mouseout", () => {
+                img.style.transform = "scale(1)";
+                img.style.filter = "none";
+                img.style.border = "none";
+            });
+        });
+
+        function aumentarImagens() {
+            const imagens = document.querySelectorAll(".personagem img");
+            imagens.forEach(img => {
+                img.style.transform = "scale(1.2)";  
+                img.style.transition = "0.5s";      
+                img.style.filter = "drop-shadow(0 0 15px red) saturate(180%)";
+            });
+        }
+
+        function diminuirImagens() {
+            const imagens = document.querySelectorAll(".personagem img");
+            imagens.forEach(img => {
+                img.style.transform = "scale(1)";
+                img.style.filter = "none";
+            });
+        }
+
+        document.addEventListener("keydown", (event) => {
+            if (event.key === "w" || event.key === "W") {
+                aumentarImagens();
+            }
+            if (event.key === "s" || event.key === "S") {
+                diminuirImagens();
+            }
+        });
+
+    </script>
+
+</body>
+</html>

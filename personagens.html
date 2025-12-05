@@ -1,0 +1,178 @@
+﻿<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Personagens Tokyo Ghoul</title>
+    <link href="style.css" rel="stylesheet">
+</head>
+<body>
+    <header>
+        <h1>Personagens de Tokyo Ghoul</h1>
+        <nav>
+            <a href="curicaco.html">Página Inicial</a>
+        </nav>
+
+    </header>
+
+    <main>
+        <aside>
+            <button onclick="ativarOlhoGhoul()">Ativar Olho Ghoul</button>
+            <button onclick="desativarOlhoGhoul()">Voltar ao Normal</button>
+        </aside>
+
+        <div class="grid-2">
+            <section class="personagem">
+                <img src="kenkaneki.jpeg" alt="Ken Kaneki">
+                <h2>Ken Kaneki</h2>
+                <p>Protagonista da série, que após um acidente com Rize se torna meio-humano, meio-ghoul.</p>
+            </section>
+
+            <section class="personagem">
+                <img src="Rize.jpeg" alt="Rize Kamishiro">
+                <h2>Rize Kamishiro</h2>
+                <p>A ghoul que muda o destino de Kaneki. Seus órgãos são transplantados para ele.</p>
+            </section>
+
+            <section class="personagem">
+                <img src="Touka.jpeg" alt="Touka Kirishima">
+                <h2>Touka Kirishima</h2>
+                <p>Ghoul que trabalha no Anteiku. Forte e determinada, ajuda Kaneki a se adaptar ao novo mundo.</p>
+            </section>
+
+            <section class="personagem">
+                <img src="Arima Kishou - Quinque_ Owl Ukaku SSS.jpeg" alt="Kishou Arima">
+                <h2>Kishou Arima</h2>
+                <p>Investigador lendário da CCG, conhecido como Ceifador Branco. Tem papel crucial na história.</p>
+            </section>
+
+            <section class="personagem">
+                <img src="suzuya juuzou _ tokyo ghoul.jpeg" alt="Juuzou Suzuya">
+                <h2>Juuzou Suzuya</h2>
+                <p>Investigador excêntrico da CCG, com aparência infantil e habilidades brutais.</p>
+            </section>
+
+            <section class="personagem">
+                <img src="Hideyoshi Nagachika.jpeg" alt="Hideyoshi Nagachika">
+                <h2>Hideyoshi Nagachika</h2>
+                <p>Melhor amigo de Kaneki, humano leal que sempre tenta protegê-lo.</p>
+            </section>
+
+            <section class="personagem">
+                <img src="Seidou Takizawa _ Tokyo Ghoul.jpeg" alt="Seidou Takizawa">
+                <h2>Seidou Takizawa</h2>
+                <p>Investigador da CCG que acaba se tornando ghoul artificial, sofrendo grande transformação.</p>
+            </section>
+
+            <section class="personagem">
+                <img src="𝐄𝐭𝐨 𝐘𝐨𝐬𝐡𝐢𝐦𝐮𝐫𝐚.jpeg" alt="Eto Yoshimura">
+                <h2>Eto Yoshimura</h2>
+                <p>Ghoul poderosa e misteriosa, líder da organização Aogiri Tree.</p>
+            </section>
+
+            <section class="personagem">
+                <img src="─ 𝐎𝐌𝐎𝐑𝐈 𝐘𝐀𝐊𝐔𝐍𝐎 - 𝐉𝐀𝐒𝐎𝐍 _ ♡̸.jpeg" alt="Yamori (Jason)">
+                <h2>Yamori (Jason)</h2>
+                <p>Ghoul cruel e sádico, responsável por torturar Kaneki e marcar sua transformação.</p>
+            </section>
+
+            <section class="personagem">
+                <img src="Furuta  Tokyo ghoul.jpeg" alt="Nimura Furuta">
+                <h2>Nimura Furuta</h2>
+                <p>Personagem complexo, manipulador e imprevisível, com papel chave nos eventos finais.</p>
+            </section>
+
+            <section class="personagem">
+                <img src="Kuzen Yoshimura _ Tokyo Ghoul_re.jpeg" alt="Yoshimura">
+                <h2>Yoshimura</h2>
+                <p>Gerente do café Anteiku, ghoul sábio que guia Kaneki e outros jovens ghouls.</p>
+            </section>
+        </div>
+    </main>
+    <button id="toggleTema">Alternar Modo Ghoul</button>
+
+    <footer>
+        <p>Tokyo Ghoul | Página de Personagens</p>
+    </footer>
+
+    <script>
+        const botaoTema = document.getElementById("toggleTema");
+        botaoTema.addEventListener("click", () => {
+            document.body.classList.toggle("ghoul");
+        });
+    </script>
+    <script src="Lokiomeo.js"></script>
+    <script>
+        function ativarOlhoGhoul() {
+            const imagens = document.querySelectorAll("img");
+            imagens.forEach(img => {
+                img.style.filter = "drop-shadow(0 0 15px red) saturate(200%)";
+                img.style.transform = "scale(1.05)";
+                img.style.transition = "0.5s";
+            });
+        }
+
+        function desativarOlhoGhoul() {
+            const imagens = document.querySelectorAll("img");
+            imagens.forEach(img => {
+                img.style.filter = "";   
+                img.style.transform = "";
+                img.style.transition = "0.5s";
+            });
+        }
+        const titulos = document.querySelectorAll("h1, h2");
+
+        titulos.forEach(titulo => {
+            titulo.addEventListener("dblclick", () => {
+                titulo.style.color = "#b30000";
+                titulo.style.textShadow = "0 0 10px red";
+            });
+        });
+
+        const imagens = document.querySelectorAll(".personagem img");
+
+        imagens.forEach(img => {
+
+            img.addEventListener("mouseover", () => {
+                img.style.transform = "scale(1.1)";
+                img.style.filter = "drop-shadow(0 0 15px red) saturate(180%)";
+                img.style.border = "3px solid #b30000";
+                img.style.transition = "0.3s";
+            });
+
+            img.addEventListener("mouseout", () => {
+                img.style.transform = "scale(1)";
+                img.style.filter = "none";
+                img.style.border = "none";
+            });
+        });
+
+    function aumentarImagens() {
+            const imagens = document.querySelectorAll(".personagem img");
+            imagens.forEach(img => {
+                img.style.transform = "scale(1.2)";  
+                img.style.transition = "0.5s";       
+                img.style.filter = "drop-shadow(0 0 15px red) saturate(180%)";
+            });
+        }
+
+        function diminuirImagens() {
+            const imagens = document.querySelectorAll(".personagem img");
+            imagens.forEach(img => {
+                img.style.transform = "scale(1)";
+                img.style.filter = "none";
+            });
+        }
+
+        document.addEventListener("keydown", (event) => {
+            if (event.key === "w" || event.key === "W") {
+                aumentarImagens();
+            }
+            if (event.key === "s" || event.key === "S") {
+                diminuirImagens();
+            }
+        });
+
+    </script>
+</body>
+</html>
